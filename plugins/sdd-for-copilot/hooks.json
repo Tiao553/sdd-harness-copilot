@@ -1,0 +1,21 @@
+{
+  "version": 1,
+  "hooks": {
+    "preToolUse": [
+      {
+        "type": "command",
+        "bash": "python3 \"$PLUGIN_ROOT/scripts/copilot_security_hook.py\"",
+        "powershell": "python \"$env:PLUGIN_ROOT\\scripts\\copilot_security_hook.py\"",
+        "timeoutSec": 5
+      }
+    ],
+    "sessionStart": [
+      {
+        "type": "command",
+        "bash": "python3 \"$PLUGIN_ROOT/scripts/session_start_hook.py\"",
+        "powershell": "python \"$env:PLUGIN_ROOT\\scripts\\session_start_hook.py\"",
+        "timeoutSec": 5
+      }
+    ]
+  }
+}

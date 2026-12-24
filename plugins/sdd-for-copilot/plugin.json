@@ -1,0 +1,21 @@
+{
+  "name": "sdd-for-copilot",
+  "version": "3.1.1-copilot.1",
+  "description": "AgentSpec SDD para GitHub Copilot (spec-driven development para engenharia de dados).",
+  "author": {
+    "name": "Sebastião & AgentSpec Community"
+  },
+  "homepage": "https://github.com/Tiao553/sdd-harness-copilot",
+  "repository": "https://github.com/Tiao553/sdd-harness-copilot",
+  "license": "MIT",
+  "keywords": [
+    "spec-driven-development",
+    "data-engineering",
+    "sdd",
+    "github-copilot"
+  ],
+  "agents": "agents/",
+  "skills": "skills/",
+  "hooks": "hooks.json",
+  "mcpServers": ".mcp.json"
+}
